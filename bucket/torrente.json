@@ -1,0 +1,32 @@
+{
+    "version": "0.1.0",
+    "description": "Private BitTorrent client that works only over I2P",
+    "homepage": "https://github.com/NUXX-G/torrente",
+    "license": "MIT",
+    "notes": [
+        "Run 'torrente' to start: a short assistant sets everything up.",
+        "Some antivirus products flag i2pd.exe (the I2P router) as a potentially unwanted program."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/NUXX-G/torrente/releases/download/v0.1.0/torrente-0.1.0-x86_64-windows.zip",
+            "hash": "ce11efa4e3e6ca8c1949d5f7d7678dbacb63c28ecf1cbcb18f1fbe7a06d50583",
+            "extract_dir": "torrente-0.1.0-x86_64-windows"
+        }
+    },
+    "bin": "torrente.exe",
+    "checkver": {
+        "github": "https://github.com/NUXX-G/torrente"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/NUXX-G/torrente/releases/download/v$version/torrente-$version-x86_64-windows.zip",
+                "extract_dir": "torrente-$version-x86_64-windows"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
